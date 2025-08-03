@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://4wdgt3fdt55b"]
+
+[ext_resource type="Script" uid="uid://d34cp1mbvn2mw" path="res://game.gd" id="1_fc0e3"]
+[ext_resource type="PackedScene" uid="uid://dbsa20n8uroxr" path="res://tile_sprites.tscn" id="2_e2o6t"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_fc0e3")
+
+[node name="AnimatedSprite2D" parent="." instance=ExtResource("2_e2o6t")]
